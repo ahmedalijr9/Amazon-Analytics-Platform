@@ -1,0 +1,101 @@
+StoreKey,StoreID,StoreName,City
+1,STR001,Amazon Store 1,Seattle
+2,STR002,Amazon Store 2,Los Angeles
+3,STR003,Amazon Store 3,Los Angeles
+4,STR004,Amazon Store 4,Dallas
+5,STR005,Amazon Store 5,New York
+6,STR006,Amazon Store 6,Miami
+7,STR007,Amazon Store 7,New York
+8,STR008,Amazon Store 8,New York
+9,STR009,Amazon Store 9,Miami
+10,STR010,Amazon Store 10,Los Angeles
+11,STR011,Amazon Store 11,Houston
+12,STR012,Amazon Store 12,Phoenix
+13,STR013,Amazon Store 13,Dallas
+14,STR014,Amazon Store 14,Miami
+15,STR015,Amazon Store 15,Miami
+16,STR016,Amazon Store 16,Chicago
+17,STR017,Amazon Store 17,Houston
+18,STR018,Amazon Store 18,Chicago
+19,STR019,Amazon Store 19,Los Angeles
+20,STR020,Amazon Store 20,Los Angeles
+21,STR021,Amazon Store 21,Miami
+22,STR022,Amazon Store 22,Houston
+23,STR023,Amazon Store 23,Chicago
+24,STR024,Amazon Store 24,Miami
+25,STR025,Amazon Store 25,Houston
+26,STR026,Amazon Store 26,New York
+27,STR027,Amazon Store 27,Phoenix
+28,STR028,Amazon Store 28,Houston
+29,STR029,Amazon Store 29,Dallas
+30,STR030,Amazon Store 30,Chicago
+31,STR031,Amazon Store 31,Miami
+32,STR032,Amazon Store 32,Los Angeles
+33,STR033,Amazon Store 33,Miami
+34,STR034,Amazon Store 34,Los Angeles
+35,STR035,Amazon Store 35,Dallas
+36,STR036,Amazon Store 36,Houston
+37,STR037,Amazon Store 37,New York
+38,STR038,Amazon Store 38,Phoenix
+39,STR039,Amazon Store 39,Houston
+40,STR040,Amazon Store 40,New York
+41,STR041,Amazon Store 41,New York
+42,STR042,Amazon Store 42,Houston
+43,STR043,Amazon Store 43,Los Angeles
+44,STR044,Amazon Store 44,Dallas
+45,STR045,Amazon Store 45,Phoenix
+46,STR046,Amazon Store 46,Los Angeles
+47,STR047,Amazon Store 47,New York
+48,STR048,Amazon Store 48,Houston
+49,STR049,Amazon Store 49,Seattle
+50,STR050,Amazon Store 50,Los Angeles
+51,STR051,Amazon Store 51,Chicago
+52,STR052,Amazon Store 52,Miami
+53,STR053,Amazon Store 53,Houston
+54,STR054,Amazon Store 54,Seattle
+55,STR055,Amazon Store 55,Seattle
+56,STR056,Amazon Store 56,Los Angeles
+57,STR057,Amazon Store 57,Miami
+58,STR058,Amazon Store 58,Los Angeles
+59,STR059,Amazon Store 59,Houston
+60,STR060,Amazon Store 60,New York
+61,STR061,Amazon Store 61,Dallas
+62,STR062,Amazon Store 62,Seattle
+63,STR063,Amazon Store 63,Los Angeles
+64,STR064,Amazon Store 64,Los Angeles
+65,STR065,Amazon Store 65,Phoenix
+66,STR066,Amazon Store 66,Chicago
+67,STR067,Amazon Store 67,Houston
+68,STR068,Amazon Store 68,Los Angeles
+69,STR069,Amazon Store 69,Miami
+70,STR070,Amazon Store 70,Seattle
+71,STR071,Amazon Store 71,New York
+72,STR072,Amazon Store 72,Los Angeles
+73,STR073,Amazon Store 73,Dallas
+74,STR074,Amazon Store 74,Phoenix
+75,STR075,Amazon Store 75,Miami
+76,STR076,Amazon Store 76,Miami
+77,STR077,Amazon Store 77,Los Angeles
+78,STR078,Amazon Store 78,Phoenix
+79,STR079,Amazon Store 79,Seattle
+80,STR080,Amazon Store 80,Los Angeles
+81,STR081,Amazon Store 81,Los Angeles
+82,STR082,Amazon Store 82,Seattle
+83,STR083,Amazon Store 83,Dallas
+84,STR084,Amazon Store 84,Miami
+85,STR085,Amazon Store 85,New York
+86,STR086,Amazon Store 86,Phoenix
+87,STR087,Amazon Store 87,Phoenix
+88,STR088,Amazon Store 88,Seattle
+89,STR089,Amazon Store 89,Los Angeles
+90,STR090,Amazon Store 90,Dallas
+91,STR091,Amazon Store 91,Miami
+92,STR092,Amazon Store 92,Miami
+93,STR093,Amazon Store 93,Houston
+94,STR094,Amazon Store 94,Houston
+95,STR095,Amazon Store 95,New York
+96,STR096,Amazon Store 96,Houston
+97,STR097,Amazon Store 97,Chicago
+98,STR098,Amazon Store 98,Houston
+99,STR099,Amazon Store 99,Chicago
+100,STR100,Amazon Store 100,Los Angeles
